@@ -1,0 +1,8 @@
+# node modudules
+node_modules/
+
+# variabes de entorno
+.env
+
+notes
+
